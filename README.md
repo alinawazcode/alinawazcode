@@ -34,7 +34,7 @@ strengths:
   - secure, tested backends (Django, FastAPI)
 how_i_work: [reproducible runs, baselines first, honest reporting]
 shipped: [PyPI package, Hugging Face models and Spaces, Dockerized apps, CI pipelines]
-publications: [preprint on Preprints.org, software archive on Zenodo]
+publications: [arXiv preprint (cs.CL), software archive on Zenodo]
 ```
 
 I'm a Python developer who takes machine learning work from a research notebook to something other people can install, call and trust. I build the whole chain: labeled datasets, training and evaluation, then packaging, APIs and deployment. My NLP projects focus on low-resource languages, which taught me to benchmark carefully and report negative results when the numbers demand it.
@@ -139,7 +139,7 @@ I'm a Python developer who takes machine learning work from a research notebook 
         <a href="https://huggingface.co/alinawazmahar/sindhi-tokenizer"><img src="https://img.shields.io/badge/Model-FFB000?style=flat-square&logo=huggingface&logoColor=black" alt="Model" /></a>
         <a href="https://alinawazcode.github.io/sindhi-tokenizer/"><img src="https://img.shields.io/badge/Docs-4F46E5?style=flat-square&logo=readthedocs&logoColor=white" alt="Docs" /></a>
         <a href="https://doi.org/10.5281/zenodo.23962474"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23962474-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" /></a>
-        <a href="https://www.preprints.org/manuscript/202611.1598"><img src="https://img.shields.io/badge/Preprint-Preprints.org-2F6FB0?style=flat-square&logo=readthedocs&logoColor=white" alt="Preprint on Preprints.org" /></a>
+        <a href="https://arxiv.org/abs/2611.20126"><img src="https://img.shields.io/badge/arXiv-2611.20126-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper on arXiv" /></a>
       </p>
     </td>
   </tr>
@@ -154,9 +154,9 @@ I'm a Python developer who takes machine learning work from a research notebook 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>📄 Preprint</b><br />
-      <a href="https://doi.org/10.20944/preprints202611.1598.v1">A Corpus-Driven SentencePiece Unigram Tokenizer for Sindhi: Design and Benchmark Against Fourteen Existing Tokenizers</a><br />
-      <sub>Preprints.org · version 1 · not peer-reviewed</sub>
+      <b>📄 Paper (arXiv)</b><br />
+      <a href="https://arxiv.org/abs/2611.20126">A Corpus-Driven SentencePiece Unigram Tokenizer for Sindhi: Design and Benchmark Against Fourteen Existing Tokenizers</a><br />
+      <sub>arXiv:2611.20126 · cs.CL · version 1 · not peer-reviewed · also on <a href="https://doi.org/10.20944/preprints202611.1598.v1">Preprints.org</a></sub>
     </td>
     <td width="50%" valign="top">
       <b>📦 Software archive</b><br />
