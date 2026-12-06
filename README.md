@@ -64,8 +64,8 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/alinawazcode/passli">Passli</a></h3>
-      <b>Zero-knowledge document sharing</b>
-      <p>High-security document sharing with AES-256-GCM encryption, single-use QR passes, rate-limiting defense, granular expiration controls, and zero server-side plaintext exposure.</p>
+      <b>Secure document sharing with expiring, single-use passes</b>
+      <p>Django app that encrypts documents at rest with AES-256-GCM and shares them through expiring or single-use QR passes, with rate limiting, expiration controls and an audit log.</p>
       <p>
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
         <img src="https://img.shields.io/badge/AES--256--GCM-C0392B?style=flat-square" alt="AES-256-GCM" />
