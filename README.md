@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://ali-folio-8qoc.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1020" alt="Portfolio" /></a> <a href="https://github.com/alinawazcode/alinawazcode/blob/main/Ali_Nawaz_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0B1020" alt="Resume" /></a> <a href="https://www.linkedin.com/in/ali-nawaz-786w/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn" /></a> <a href="https://huggingface.co/alinawazmahar"><img src="https://img.shields.io/badge/Hugging%20Face-FFB000?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=0B1020" alt="Hugging Face" /></a>
+  <a href="https://ali-folio-8qoc.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1020" alt="Portfolio" /></a> <a href="https://github.com/alinawazcode/alinawazcode/blob/main/Ali_Nawaz_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0B1020" alt="Resume" /></a> <a href="https://www.linkedin.com/in/ali-nawaz-786w/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn" /></a> <a href="https://huggingface.co/alinawazmahar"><img src="https://img.shields.io/badge/Hugging%20Face-FFB000?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=0B1020" alt="Hugging Face" /></a> <a href="https://scholar.google.com/citations?user=IJd0tQ0AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0B1020" alt="Google Scholar" /></a>
 </div>
 
 <img src="assets/h-about.svg" width="100%" alt="01 About" />
@@ -15,7 +15,7 @@ role: Python Developer · ML & NLP Engineer
 status: open to opportunities
 looking_for: [Python Developer, ML Engineer, NLP Engineer]
 education: Computer Science, Shaikh Ayaz University
-publications: [arXiv preprint (cs.CL), Zenodo software archive]
+publications: [arXiv preprint (cs.CL), Zenodo software archive, Google Scholar]
 ```
 
 I'm a Python developer working on machine learning and NLP. I train and evaluate models, then package them as libraries, APIs and demos that other people can use.
