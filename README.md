@@ -128,8 +128,8 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
 <br />
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/alinawazcode/sindhi-tokenizer/pull/2) in [alinawazcode/sindhi-tokenizer](https://github.com/alinawazcode/sindhi-tokenizer)
-2. 💪 Opened PR [#2](https://github.com/alinawazcode/sindhi-tokenizer/pull/2) in [alinawazcode/sindhi-tokenizer](https://github.com/alinawazcode/sindhi-tokenizer)
+1. 🎉 Merged PR [#1](https://github.com/alinawazcode/ba-lipi/pull/1) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+2. 💪 Opened PR [#1](https://github.com/alinawazcode/ba-lipi/pull/1) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
 3. 🚀 Published release [Sindhi Tokenizer Python SDK v1.1.0](https://github.com/alinawazcode/sindhi-tokenizer/releases/tag/v1.1.0) in [alinawazcode/sindhi-tokenizer](https://github.com/alinawazcode/sindhi-tokenizer)
 4. 🎉 Merged PR [#1](https://github.com/alinawazcode/sindhi-tokenizer/pull/1) in [alinawazcode/sindhi-tokenizer](https://github.com/alinawazcode/sindhi-tokenizer)
 5. 💪 Opened PR [#1](https://github.com/alinawazcode/sindhi-tokenizer/pull/1) in [alinawazcode/sindhi-tokenizer](https://github.com/alinawazcode/sindhi-tokenizer)
