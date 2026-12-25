@@ -92,6 +92,24 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/alinawazcode/ba-lipi">Ba-Lipi</a></h3>
+      <b>Benchmark for language models on Roman vs Perso-Arabic Sindhi</b>
+      <p>Open benchmark of 2,000 paired sentence-completion items, evaluated on five open models. Accuracy is 10.1 points lower on average in Roman script, and transliterating back recovers about 57% of that gap. Raw per-item predictions are included, so every table can be recomputed without a GPU.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Transformers-FFB000?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
+        <img src="https://img.shields.io/badge/LLM%20Evaluation-A78BFA?style=flat-square" alt="LLM evaluation" />
+        <img src="https://img.shields.io/badge/Bootstrap%20CIs-34D399?style=flat-square" alt="Bootstrap confidence intervals" />
+      </p>
+      <p>
+        <a href="https://github.com/alinawazcode/ba-lipi"><img src="https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://huggingface.co/datasets/alinawazmahar/ba-lipi"><img src="https://img.shields.io/badge/Dataset-FFB000?style=flat-square&logo=huggingface&logoColor=black" alt="Dataset" /></a>
+        <a href="https://doi.org/10.5281/zenodo.25598334"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25598334-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" /></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -111,6 +129,18 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
       <b>📦 Software archive</b><br />
       <a href="https://doi.org/10.5281/zenodo.23962474">Sindhi Tokenizer v1.0.0</a><br />
       <sub>Zenodo · DOI 10.5281/zenodo.23962474</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>📊 Benchmark dataset</b><br />
+      <a href="https://huggingface.co/datasets/alinawazmahar/ba-lipi">Ba-Lipi: A Roman Sindhi benchmark for language models</a><br />
+      <sub>Hugging Face · CC BY-SA 4.0 data, Apache-2.0 code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>📦 Benchmark archive</b><br />
+      <a href="https://doi.org/10.5281/zenodo.25598334">Ba-Lipi v0.1.0</a><br />
+      <sub>Zenodo · DOI 10.5281/zenodo.25598334</sub>
     </td>
   </tr>
 </table>
