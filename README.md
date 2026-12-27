@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Ali Nawaz — Python Developer, ML and NLP Engineer. Open to opportunities." width="100%" />
+  <img src="assets/banner.svg" alt="Ali Nawaz — ML and NLP Engineer. Open to opportunities." width="100%" />
 </div>
 
 <div align="center">
@@ -11,14 +11,14 @@
 ```yaml
 # profile.yaml
 name: Ali Nawaz
-role: Python Developer · ML & NLP Engineer
+role: ML & NLP Engineer
 status: open to opportunities
-looking_for: [Python Developer, ML Engineer, NLP Engineer]
+looking_for: [ML Engineer, NLP Engineer, AI Engineer]
 education: Computer Science, Shaikh Ayaz University
 publications: [arXiv preprint (cs.CL), Zenodo software archive, Google Scholar]
 ```
 
-I'm a Python developer working on machine learning and NLP. I train and evaluate models, then package them as libraries, APIs and demos that other people can use.
+I'm an ML and NLP engineer, focused on low-resource languages. I train and evaluate models, then package them as libraries, APIs and demos that other people can use.
 
 <img src="assets/h-stack.svg" width="100%" alt="02 Toolchain" />
 
@@ -175,7 +175,7 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
 <sub>Updated automatically by GitHub Actions.</sub>
 
 <div align="center">
-  <b>Looking for a Python / ML engineer?</b> Reach me on <a href="https://www.linkedin.com/in/ali-nawaz-786w/">LinkedIn</a> or see my <a href="https://ali-folio-8qoc.vercel.app/">portfolio</a>.
+  <b>Looking for an ML / NLP engineer?</b> Reach me on <a href="https://www.linkedin.com/in/ali-nawaz-786w/">LinkedIn</a> or see my <a href="https://ali-folio-8qoc.vercel.app/">portfolio</a>.
 </div>
 
 <div align="center">
