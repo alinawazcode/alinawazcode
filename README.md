@@ -158,12 +158,12 @@ I'm a Python developer working on machine learning and NLP. I train and evaluate
 <br />
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/alinawazcode/ba-lipi/pull/9) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
-2. 💪 Opened PR [#9](https://github.com/alinawazcode/ba-lipi/pull/9) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
-3. 🎉 Merged PR [#8](https://github.com/alinawazcode/ba-lipi/pull/8) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
-4. 💪 Opened PR [#8](https://github.com/alinawazcode/ba-lipi/pull/8) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
-5. 🚀 Published release [Ba-Lipi v0.1.0](https://github.com/alinawazcode/ba-lipi/releases/tag/v0.1.0) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
-6. 🎉 Merged PR [#7](https://github.com/alinawazcode/ba-lipi/pull/7) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+1. 🎉 Merged PR [#10](https://github.com/alinawazcode/ba-lipi/pull/10) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+2. 💪 Opened PR [#10](https://github.com/alinawazcode/ba-lipi/pull/10) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+3. 🎉 Merged PR [#9](https://github.com/alinawazcode/ba-lipi/pull/9) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+4. 💪 Opened PR [#9](https://github.com/alinawazcode/ba-lipi/pull/9) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+5. 🎉 Merged PR [#8](https://github.com/alinawazcode/ba-lipi/pull/8) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
+6. 💪 Opened PR [#8](https://github.com/alinawazcode/ba-lipi/pull/8) in [alinawazcode/ba-lipi](https://github.com/alinawazcode/ba-lipi)
 7. 🎉 Merged PR [#15](https://github.com/alinawazcode/sindhi-nlp/pull/15) in [alinawazcode/sindhi-nlp](https://github.com/alinawazcode/sindhi-nlp)
 8. 💪 Opened PR [#15](https://github.com/alinawazcode/sindhi-nlp/pull/15) in [alinawazcode/sindhi-nlp](https://github.com/alinawazcode/sindhi-nlp)
 9. 🎉 Merged PR [#14](https://github.com/alinawazcode/sindhi-nlp/pull/14) in [alinawazcode/sindhi-nlp](https://github.com/alinawazcode/sindhi-nlp)
