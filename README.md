@@ -93,7 +93,7 @@ I'm an ML and NLP engineer, focused on low-resource languages. I train and evalu
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/alinawazcode/ba-lipi">Ba-Lipi</a></h3>
       <b>Benchmark for language models on Roman vs Perso-Arabic Sindhi</b>
       <p>Open benchmark of 2,000 paired sentence-completion items, evaluated on five open models. Accuracy is 10.1 points lower on average in Roman script, and transliterating back recovers about 57% of that gap. Raw per-item predictions are included, so every table can be recomputed without a GPU.</p>
@@ -106,7 +106,24 @@ I'm an ML and NLP engineer, focused on low-resource languages. I train and evalu
       <p>
         <a href="https://github.com/alinawazcode/ba-lipi"><img src="https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
         <a href="https://huggingface.co/datasets/alinawazmahar/ba-lipi"><img src="https://img.shields.io/badge/Dataset-FFB000?style=flat-square&logo=huggingface&logoColor=black" alt="Dataset" /></a>
+        <a href="https://arxiv.org/abs/2612.42031"><img src="https://img.shields.io/badge/arXiv-2612.42031-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv paper" /></a>
         <a href="https://doi.org/10.5281/zenodo.25598334"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25598334-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/alinawazcode/kunmit">Kunmit</a></h3>
+      <b>Android app: make progress, earn a break</b>
+      <p>Open source Android app that turns qualifying GitHub commits into time for the apps you choose to limit. Each qualifying commit earns 10 minutes, up to 90 per day. Data stays on the phone, with no ads or analytics.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+        <img src="https://img.shields.io/badge/MIT-34D399?style=flat-square" alt="MIT license" />
+      </p>
+      <p>
+        <a href="https://github.com/alinawazcode/kunmit"><img src="https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/alinawazcode/kunmit/releases/latest"><img src="https://img.shields.io/badge/Download%20APK-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Download APK" /></a>
+        <a href="https://alinawazcode.github.io/kunmit/"><img src="https://img.shields.io/badge/Website-60A5FA?style=flat-square" alt="Website" /></a>
       </p>
     </td>
   </tr>
@@ -133,9 +150,9 @@ I'm an ML and NLP engineer, focused on low-resource languages. I train and evalu
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>📊 Benchmark dataset</b><br />
-      <a href="https://huggingface.co/datasets/alinawazmahar/ba-lipi">Ba-Lipi: A Roman Sindhi benchmark for language models</a><br />
-      <sub>Hugging Face · CC BY-SA 4.0 data, Apache-2.0 code</sub>
+      <b>📄 Paper (arXiv)</b><br />
+      <a href="https://arxiv.org/abs/2612.42031">Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?</a><br />
+      <sub>arXiv:2612.42031 · cs.CL · preprint, not peer-reviewed</sub>
     </td>
     <td width="50%" valign="top">
       <b>📦 Benchmark archive</b><br />
